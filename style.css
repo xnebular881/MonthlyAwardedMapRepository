@@ -1,0 +1,104 @@
+body {
+    background: rgb(30, 53, 112);
+    font-family: 'Outfit', sans-serif;
+    color: white;
+    font-size: large;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+}
+
+hr {
+    height: 4px;
+    background-color: white; /* opaque bar */
+}
+
+button {
+    font-family: 'Outfit', sans-serif;
+    background-color: rgba(0, 0, 0, 0);
+    border-color: rgba(0, 0, 0, 0);
+    color: white;
+    padding: 8px;
+    font-size: smaller;
+    cursor: pointer;
+  }
+
+a:link {
+    color: #9de8ff;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+
+/* p {
+    text-indent: 3rem;
+} */
+
+.a27, .a26, .a25 {
+    color: white;
+    font-size: x-large;
+    font-family: 'Outfit', sans-serif;
+    padding: 10px;
+    border: none;
+    border-radius: 0px;
+  }
+
+.a27 {
+  background-color:rgb(134, 11, 206);
+}
+
+.a26 {
+    background-color:rgb(45, 122, 211);
+  }
+
+.a25 {
+    background-color:rgb(38, 165, 38);
+ }
+
+h1, h2, h3 {
+  margin: 0px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.tooltip {
+  display: inline-block;
+  border-bottom: 1px dotted white;
+}
+
+.tooltiptext {
+  visibility: hidden;
+  width: 130px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px;
+  position: absolute;
+  z-index: 1;
+}
+
+.tooltip:hover .tooltiptext {
+visibility: visible;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: whitesmoke 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #5b93e6; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #2d66e2; 
+}

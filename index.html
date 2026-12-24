@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<head>
+  <title>Monthly Awarded Map Repository</title>
+  <meta charset="UTF-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="expertRanked.png">
+  <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+  <script>
+
+  $(function(){
+    $("#button-25").click(function(){
+      $("#25").slideToggle(400);
+    });
+  });
+
+  $(function(){
+    $("#button-26").click(function(){
+      $("#26").slideToggle(400);
+    });
+  });
+
+  /* $(function(){
+    $("#button-27").click(function(){
+      $("#27").slideToggle(400);
+    });
+  }); */
+    
+</script>
+</head>
+
+<body>
+  <div style="text-align: center;">
+  The current home of Monthly Awarded Map Rundown, a series created by xNebular which breaks down the maps awarded every month in Pulsus. This is a temporary page while I work on the much larger-scale Pulsus Skills Web. MAMR will be merged with it when it's complete. If you'd like to contribute, have anything you'd like to be included, or have anything you'd like to say as a mapper, DM @xnebular on Discord.<br><br>
+  Credit to caoutchouc for the idea and to Phonem's Awarded Map Tracker for predating this. 
+  </div><br>
+
+  <!-- <button id="button-27" class="a27">2027</button><br>
+  <div id="27" class="a27" style="display:none">
+    <button onclick="updateRundown('./rundowns/2027/01')">January</button>
+    <button onclick="updateRundown('./rundowns/2027/02')">February</button>
+    <button onclick="updateRundown('./rundowns/2027/03')">March</button>
+    <button onclick="updateRundown('./rundowns/2027/04')">April</button>
+    <button onclick="updateRundown('./rundowns/2027/05')">May</button>
+    <button onclick="updateRundown('./rundowns/2027/06')">June</button>
+    <button onclick="updateRundown('./rundowns/2027/07')">July</button>
+    <button onclick="updateRundown('./rundowns/2027/08')">August</button>
+    <button onclick="updateRundown('./rundowns/2027/09')">September</button>
+    <button onclick="updateRundown('./rundowns/2027/10')">October</button>
+    <button onclick="updateRundown('./rundowns/2027/11')">November</button>
+    <button onclick="updateRundown('./rundowns/2027/12')">December</button>
+    </div><br> 
+    
+    so that i can just uncomment :D -->
+
+  <button id="button-26" class="a26">2026</button><br>
+  <div id="26" class="a26" style="display:none">
+    <button onclick="updateRundown('./rundowns/2026/01')">January</button>
+    <button onclick="updateRundown('./rundowns/2026/02')">February</button>
+    <button onclick="updateRundown('./rundowns/2026/03')">March</button>
+    <button onclick="updateRundown('./rundowns/2026/05')">May</button>
+    <button onclick="updateRundown('./rundowns/2026/06')">June</button>
+    <button onclick="updateRundown('./rundowns/2026/07')">July</button>
+    <button onclick="updateRundown('./rundowns/2026/08')">August</button>
+    <button onclick="updateRundown('./rundowns/2026/11')">November</button>
+  <!--  <button onclick="updateRundown('./rundowns/2026/12')">December</button> -->
+  </div><br>
+  <button id="button-25" class="a25">2025</button><br>
+  <div id="25" class="a25" style="display:none">
+    <button onclick="updateRundown('./rundowns/2025/04')">April</button>
+    <button onclick="updateRundown('./rundowns/2025/05')">May</button>
+    <button onclick="updateRundown('./rundowns/2025/06')">June</button>
+    <button onclick="updateRundown('./rundowns/2025/07')">July</button>
+    <button onclick="updateRundown('./rundowns/2025/08')">August</button>
+    <button onclick="updateRundown('./rundowns/2025/09')">September</button>
+    <button onclick="updateRundown('./rundowns/2025/10')">October</button>
+    <button onclick="updateRundown('./rundowns/2025/11')">November</button>
+    <button onclick="updateRundown('./rundowns/2025/12')">December</button>
+  </div><br>
+  <hr><br>
+  <div id="currentDate" style="text-align: center;"></div>
+  <div id="currentRundown"></div>
+</body>
+<script>
+  function updateRundown(path) {
+    // alert("Path is now "+path)
+    $("#currentRundown").load(path+".html");
+    getDateFrom(path)
+  }
+
+  function getDateFrom(path) {
+    var pathArray = path.split('/')
+    let monthI = parseInt(pathArray[3]);
+    let monthS = ""
+
+    // To make next and back buttons later, I could now just monthI++ or monthI--, then add a variable for years and check if it's valid.
+
+    if(monthI == 1)
+    monthS = "January";
+    else if(monthI == 2)
+    monthS = "February";
+    else if(monthI == 3)
+    monthS = "March";
+    else if(monthI == 4)
+    monthS = "April";
+    else if(monthI == 5)
+    monthS = "May";
+    else if(monthI == 6)
+    monthS = "June";
+    else if(monthI == 7)
+    monthS = "July";
+    else if(monthI == 8)
+    monthS = "August";
+    else if(monthI == 9)
+    monthS = "September";
+    else if(monthI == 10)
+    monthS = "October";
+    else if(monthI == 11)
+    monthS = "November";
+    else if(monthI == 12)
+    monthS = "December";
+    document.getElementById("currentDate").innerText = "Current rundown: "+monthS+" "+pathArray[2];
+  }
+</script>
